@@ -2,6 +2,13 @@
 
 An offline-first loop DAW: multi-track recording from the computer keyboard or a MIDI keyboard, a 149-instrument sample library with 30 riffs and loops, your own imported sounds, per-track sound controls, a mixer, a piano roll, non-destructive groove quantizing, chord progressions, and a **Jam room** where a band follows your tempo and dynamics. It is written in Python 3.11+ with only the standard library (including a pure-Python MP3 decoder), plus vanilla JS. A 3D note-highway chart preview exports parts to its sister project, RockShiny.
 
+## Preview
+
+| | |
+|---|---|
+| ![Multi-track Loop Studio & 149 instruments](docs/screenshots/01-studio-daw.jpg)<br>**Multi-track Loop Studio & Piano Roll** | ![Adaptive-tempo Jam Room](docs/screenshots/02-jam-room.jpg)<br>**Adaptive-tempo Jam Room** |
+| ![3D Note Highway preview](docs/screenshots/03-highway-3d.jpg)<br>**3D Note Highway preview** | ![Song library & tunings](docs/screenshots/04-home-songs.jpg)<br>**Song library & tunings** |
+
 ## Highlights
 
 - **Pure Python Standard Library Backend (`rs_daw/`)**:
