@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 696" width="1200" height="696" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx="0.65" cy="0" r="1.15">
+      <stop offset="0" stop-color="#1b162a"/><stop offset="0.6" stop-color="#0b0c12"/>
+    </radialGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#eab308"/>
+    </marker>
+    <marker id="arrowGrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
+    </marker>
+    <style>
+      .title { font-size: 26px; font-weight: 800; fill: #eef1f7; letter-spacing: -0.02em; }
+      .sub { font-size: 14px; fill: #98a2b8; }
+      .panel-title { font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+      .card { fill: #141724; stroke: rgba(255,255,255,0.10); stroke-width: 1; }
+      .h { font-size: 14.5px; font-weight: 750; fill: #f0f3f9; }
+      .t { font-size: 12.1px; fill: #b8c1d4; }
+      .f { font-size: 10.6px; fill: #7f8aa3; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .num { font-size: 13px; font-weight: 800; fill: #071921; }
+      .lab { font-size: 12px; font-weight: 700; fill: #22d3ee; }
+      .labGold { font-size: 12px; font-weight: 700; fill: #facc15; }
+      .labg { font-size: 11.5px; font-weight: 600; fill: #94a3b8; }
+      .flow { stroke: #22d3ee; stroke-width: 2.2; fill: none; }
+      .flowGold { stroke: #eab308; stroke-width: 2.2; fill: none; }
+      .back { stroke: #94a3b8; stroke-width: 1.6; fill: none; stroke-dasharray: 5 5; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="696" fill="url(#bg)"/>
+
+  <!-- title -->
+  <rect x="30" y="28" width="36" height="36" rx="10" fill="url(#logo)"/>
+  <path d="M41 38 L57 46 L41 54 Z" fill="#071921"/>
+  <text x="80" y="50" class="title">How RS Studio DAW works</text>
+  <text x="80" y="72" class="sub">Zero-dependency Python 3.11+ stdlib backend  ·  100% offline vanilla JS studio, Jam Room &amp; 3D highway</text>
+
+  <!-- 1. Inputs & Library -->
+  <rect x="30" y="112" width="196" height="438" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.10)"/>
+  <text x="48" y="142" class="panel-title" fill="#cbd5e1">Inputs &amp; Library</text>
+
+  <rect x="46" y="160" width="164" height="66" rx="10" class="card"/>
+  <text x="60" y="186" class="h">MIDI &amp; Keyboard</text>
+  <text x="60" y="206" class="t">Web MIDI · sustain · keys</text>
+
+  <rect x="46" y="238" width="164" height="66" rx="10" class="card"/>
+  <text x="60" y="264" class="h">149 Presets &amp; 30 Loops</text>
+  <text x="60" y="284" class="t">RockShiny sample packs</text>
+
+  <rect x="46" y="316" width="164" height="66" rx="10" class="card"/>
+  <text x="60" y="342" class="h">Custom Audio</text>
+  <text x="60" y="362" class="t">WAV · MP3 · M4A · FLAC</text>
+
+  <text x="48" y="418" class="t">Runs 100% locally —</text>
+  <text x="48" y="436" class="t">no external packages</text>
+  <text x="48" y="476" class="f">web/presets/</text>
+  <text x="48" y="494" class="f">studio_data/</text>
+
+  <!-- 2. Python Stdlib Backend -->
+  <rect x="264" y="112" width="404" height="438" rx="18" fill="rgba(6,182,212,0.06)" stroke="#06b6d4" stroke-opacity="0.55"/>
+  <text x="286" y="142" class="panel-title" fill="#67e8f9">Python 3.11+ Stdlib  ·  rs_daw/</text>
+
+  <g>
+    <rect x="286" y="158" width="360" height="82" rx="12" class="card"/>
+    <circle cx="311" cy="199" r="13" fill="#22d3ee"/><text x="311" y="204" class="num" text-anchor="middle">1</text>
+    <text x="336" y="182" class="h">Sessions &amp; Non-Destructive Groove</text>
+    <text x="336" y="202" class="t">multi-track takes, 100-step atomic undo</text>
+    <text x="336" y="218" class="t">bar-relative swing quantize &amp; raw restore</text>
+    <text x="336" y="233" class="f">session.py · quantize.py</text>
+  </g>
+  <g>
+    <rect x="286" y="254" width="360" height="82" rx="12" class="card"/>
+    <circle cx="311" cy="295" r="13" fill="#22d3ee"/><text x="311" y="300" class="num" text-anchor="middle">2</text>
+    <text x="336" y="278" class="h">Harmony &amp; Fretboard Solver</text>
+    <text x="336" y="298" class="t">Markov progressions + Viterbi voice-leading</text>
+    <text x="336" y="314" class="t">8 tunings &amp; DP guitar/bass chart compiler</text>
+    <text x="336" y="329" class="f">progression.py · instruments.py · chart.py</text>
+  </g>
+  <g>
+    <rect x="286" y="350" width="360" height="82" rx="12" class="card"/>
+    <circle cx="311" cy="391" r="13" fill="#22d3ee"/><text x="311" y="396" class="num" text-anchor="middle">3</text>
+    <text x="336" y="374" class="h">Pure-Python MP3 &amp; Sampler</text>
+    <text x="336" y="394" class="t">minimp3 port (matches FFmpeg within 1e-5)</text>
+    <text x="336" y="410" class="t">zones, filter, drive, chorus &amp; reverb</text>
+    <text x="336" y="425" class="f">mp3.py · sampler.py · effects.py · audio.py</text>
+  </g>
+  <g>
+    <rect x="286" y="446" width="360" height="86" rx="12" class="card"/>
+    <circle cx="311" cy="489" r="13" fill="#eab308"/><text x="311" y="494" class="num" text-anchor="middle">4</text>
+    <text x="336" y="470" class="h">Local REST API &amp; Packaging</text>
+    <text x="336" y="490" class="t">CSRF-guarded HTTP API &amp; session storage</text>
+    <text x="336" y="506" class="t">loop WAV/MIDI/.chart export · zip packager</text>
+    <text x="336" y="523" class="f">server.py · cli.py · package.py</text>
+  </g>
+  <path d="M466 240 v14" class="flow" marker-end="url(#arrow)"/>
+  <path d="M466 336 v14" class="flow" marker-end="url(#arrow)"/>
+
+  <!-- 3. Offline Vanilla JS Studio -->
+  <rect x="778" y="112" width="392" height="438" rx="18" fill="rgba(244,63,94,0.06)" stroke="#f43f5e" stroke-opacity="0.55"/>
+  <text x="800" y="142" class="panel-title" fill="#fda4af">Offline Vanilla JS  ·  web/</text>
+
+  <rect x="800" y="158" width="348" height="108" rx="12" class="card"/>
+  <text x="818" y="184" class="h">Multi-Track Studio DAW</text>
+  <text x="818" y="204" class="t">lanes, piano roll, drum grid, mixer &amp; Capture</text>
+  <text x="818" y="222" class="t">YIN root-pitch custom sample editor &amp; live FX</text>
+  <text x="818" y="248" class="f">web/studio/ · web/app/webmidi.js</text>
+
+  <rect x="800" y="280" width="348" height="108" rx="12" class="card"/>
+  <text x="818" y="306" class="h">Adaptive-Tempo Jam Room</text>
+  <text x="818" y="326" class="t">band follows your tempo, phase &amp; dynamics</text>
+  <text x="818" y="344" class="t">8 styles · save any jam straight into Studio</text>
+  <text x="818" y="370" class="f">web/jam/ (follower.js, jam.js, styles.js)</text>
+
+  <rect x="800" y="402" width="348" height="130" rx="12" fill="rgba(234,179,8,0.08)" stroke="#eab308" stroke-opacity="0.60"/>
+  <text x="818" y="428" class="h">3D Note Highway (30 / 60 fps)</text>
+  <text x="818" y="448" class="t">adaptive frame governor (0 DOM queries/sec)</text>
+  <text x="818" y="466" class="t">offscreen scenery &amp; batched Canvas rendering</text>
+  <text x="818" y="484" class="t">exports playable charts directly to RockShiny</text>
+  <text x="818" y="514" class="f">web/highway/renderer.js · web/app/framegov.js</text>
+
+  <!-- internal vertical links -->
+  <path d="M974 266 v14" stroke="#eab308" stroke-opacity="0.5" stroke-width="1.5"/>
+  <path d="M974 388 v14" stroke="#eab308" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <!-- arrows between columns -->
+  <path d="M226 270 H264" class="flow" marker-end="url(#arrow)"/>
+
+  <path d="M646 295 C 708 295, 718 212, 778 212" class="flow" marker-end="url(#arrow)"/>
+  <text x="724" y="276" class="lab" text-anchor="middle">REST + JSON</text>
+  <text x="724" y="292" class="labg" text-anchor="middle">sessions &amp; charts</text>
+
+  <path d="M646 488 C 708 488, 718 338, 778 338" class="flowGold" marker-end="url(#arrowGold)"/>
+  <text x="724" y="462" class="labGold" text-anchor="middle">&gt;0.995 parity</text>
+  <text x="724" y="478" class="labg" text-anchor="middle">same sampler &amp; FX</text>
+
+  <path d="M778 134 C 738 104, 704 104, 668 122" class="back" marker-end="url(#arrowGrey)"/>
+  <text x="724" y="96" class="labg" text-anchor="middle">takes · edits · custom samples</text>
+
+  <!-- 4. Outputs strip -->
+  <rect x="264" y="582" width="906" height="90" rx="18" fill="rgba(129,140,248,0.08)" stroke="#818cf8" stroke-opacity="0.60"/>
+  <text x="286" y="610" class="panel-title" fill="#a5b4fc">Offline Mixdown &amp; Exports</text>
+  <path d="M466 550 v32" class="flow" marker-end="url(#arrow)"/>
+
+  <rect x="286" y="622" width="276" height="38" rx="9" class="card"/>
+  <text x="302" y="645" class="h">Seamless Loop WAV</text>
+  <text x="454" y="645" class="f">browser + py</text>
+
+  <rect x="578" y="622" width="276" height="38" rx="9" class="card"/>
+  <text x="594" y="645" class="h">Standard MIDI</text>
+  <text x="752" y="645" class="f">export.mid</text>
+
+  <rect x="870" y="622" width="278" height="38" rx="9" class="card"/>
+  <text x="886" y="645" class="h">RockShiny Chart</text>
+  <text x="1044" y="645" class="f">.chart.json</text>
+</svg>
