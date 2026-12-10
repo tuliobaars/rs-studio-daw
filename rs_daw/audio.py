@@ -495,8 +495,30 @@ def write_wav(buffer: AudioBuffer, path: str | Path) -> Path:
     return target
 
 
+def _validate_pcm_wav_format(data: bytes) -> None:
+    """Ensure the RIFF/WAVE header contains a `fmt ` chunk with wFormatTag == 1 (PCM)."""
+    if len(data) < 12 or data[:4] != b"RIFF" or data[8:12] != b"WAVE":
+        raise ValueError("Unsupported or malformed WAV data: missing RIFF/WAVE header")
+    offset = 12
+    data_len = len(data)
+    while offset + 8 <= data_len:
+        chunk_id = data[offset : offset + 4]
+        (chunk_size,) = struct.unpack_from("<I", data, offset + 4)
+        payload_start = offset + 8
+        if chunk_id == b"fmt ":
+            if chunk_size < 2 or payload_start + 2 > data_len:
+                raise ValueError("Unsupported or malformed WAV data: truncated fmt chunk")
+            (format_tag,) = struct.unpack_from("<H", data, payload_start)
+            if format_tag != 1:
+                raise ValueError(f"Unsupported WAV format tag {format_tag}: only integer PCM (1) is supported")
+            return
+        offset = payload_start + chunk_size + (chunk_size & 1)
+    raise ValueError("Unsupported or malformed WAV data: missing fmt chunk")
+
+
 def decode_wav_bytes(data: bytes) -> AudioBuffer:
     """Decode uncompressed 8/16/24/32-bit integer PCM WAV bytes (mono or stereo) into an AudioBuffer."""
+    _validate_pcm_wav_format(data)
     try:
         with wave.open(io.BytesIO(data), "rb") as wf:
             channels = wf.getnchannels()

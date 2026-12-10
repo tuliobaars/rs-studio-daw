@@ -13,6 +13,7 @@ coverage/
 .DS_Store
 *.sqlite
 *.db
+rs-studio-daw.Rproj
 
 # Local studio data (sessions, custom timbres, uploaded samples)
 studio_data/
