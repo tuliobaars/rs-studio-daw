@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+build/
+*.egg-info/
+coverage/
+.DS_Store
+*.sqlite
+*.db
+
+# Local studio data (sessions, custom timbres, uploaded samples)
+studio_data/

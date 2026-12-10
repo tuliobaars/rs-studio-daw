@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RS Studio DAW — Offline Note Highway &amp; Fretboard Studio</title>
+  <link rel="stylesheet" href="app/tokens.css">
+  <link rel="stylesheet" href="app/app.css">
+  <link rel="stylesheet" href="home/home.css">
+  <link rel="stylesheet" href="highway/highway.css">
+  <link rel="stylesheet" href="studio/studio.css">
+  <link rel="stylesheet" href="jam/jam.css">
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+    <header class="topbar">
+      <div class="topbar-brand">
+        <span class="brand-mark" aria-hidden="true">RS</span>
+        <div class="brand-copy">
+          <h1>RS Studio DAW</h1>
+          <span class="brand-sub">Offline MIDI &middot; Fretboard &middot; 3D Highway &middot; Studio</span>
+        </div>
+      </div>
+
+      <nav class="topbar-nav" aria-label="Primary studio navigation">
+        <button id="nav-studio" class="nav-btn" data-route="studio" type="button">Studio DAW</button>
+        <button id="nav-home" class="nav-btn active" data-route="home" type="button">Song Library &amp; Tunings</button>
+        <button id="nav-highway" class="nav-btn" data-route="highway" type="button">3D Note Highway</button>
+        <button id="nav-jam" class="nav-btn" data-route="jam" type="button">Jam Room</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <label class="file-upload-btn" title="Load a local .chart.json file offline">
+          <span>Load Chart JSON</span>
+          <input id="chart-file-input" type="file" accept=".json" hidden>
+        </label>
+        <span id="offline-badge" class="status-pill">Offline Ready</span>
+      </div>
+    </header>
+
+    <main class="main-stage">
+      <section id="view-home" class="view-panel active" aria-label="Song Library and Tuning Cards"></section>
+      <section id="view-highway" class="view-panel" aria-label="Interactive 3D Note Highway"></section>
+      <section id="view-studio" class="view-panel" aria-label="Studio DAW loop recorder"></section>
+      <section id="view-jam" class="view-panel" aria-label="Jam room: a band that follows you"></section>
+    </main>
+
+    <footer class="statusbar">
+      <span id="status-message">Ready — select a synthetic fixture to launch the 3D highway.</span>
+      <span id="shortcuts-hint" class="shortcuts-hint">Open a song or go to Studio DAW to make one</span>
+    </footer>
+  </div>
+
+  <script src="app/store.js"></script>
+  <script src="app/loader.js"></script>
+  <script src="app/framegov.js"></script>
+  <script src="app/transport.js"></script>
+  <script src="app/webmidi.js"></script>
+  <script src="highway/synth.js"></script>
+  <script src="highway/renderer.js"></script>
+  <script src="highway/highway.js"></script>
+  <script src="home/home.js"></script>
+  <script src="presets/library.js"></script>
+  <script src="studio/groove.js"></script>
+  <script src="studio/clock.js"></script>
+  <script src="studio/recorder.js"></script>
+  <script src="studio/api.js"></script>
+  <script src="studio/lanes.js"></script>
+  <script src="studio/sampler.js"></script>
+  <script src="studio/splitter.js"></script>
+  <script src="studio/browser.js"></script>
+  <script src="studio/sound.js"></script>
+  <script src="studio/mixer.js"></script>
+  <script src="studio/exporter.js"></script>
+  <script src="studio/timbre.js"></script>
+  <script src="studio/builder.js"></script>
+  <script src="studio/studio.js"></script>
+  <script src="jam/follower.js"></script>
+  <script src="jam/styles.js"></script>
+  <script src="jam/jam.js"></script>
+  <script src="app/main.js"></script>
+</body>
+</html>

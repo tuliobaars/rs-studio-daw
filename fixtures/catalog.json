@@ -1,0 +1,217 @@
+{
+  "songs": [
+    {
+      "id": "blues_shuffle_e",
+      "title": "Twelve-Bar Studio Shuffle",
+      "artist": "Studio Session Band",
+      "description": "E Standard clean electric guitar shuffle with walking bass and studio kit.",
+      "bpm": 107.99991360006912,
+      "time_signature": [
+        4,
+        4
+      ],
+      "duration_sec": 17.778,
+      "primary_tuning_id": "e_standard",
+      "midi_file": "blues_shuffle_e.mid",
+      "chart_file": "blues_shuffle_e.chart.json",
+      "wav_file": "blues_shuffle_e.wav",
+      "wav_bytes": 1176224,
+      "arrangements": [
+        {
+          "id": "arr_1_guitar",
+          "name": "Lead Guitar (E Standard)",
+          "family": "guitar",
+          "tuning_id": "e_standard",
+          "tuning_name": "E Standard",
+          "note_count": 113,
+          "difficulty": {
+            "score": 43.88,
+            "tier": "Intermediate",
+            "event_count": 61,
+            "notes_per_second": 3.43,
+            "avg_fret_shift": 1.13,
+            "max_fret": 4,
+            "chord_ratio": 0.836,
+            "open_note_ratio": 0.487,
+            "string_crossings": 0
+          }
+        },
+        {
+          "id": "arr_2_bass",
+          "name": "Bass (4-String)",
+          "family": "bass",
+          "tuning_id": "bass_4_standard",
+          "tuning_name": "4-String Bass Standard",
+          "note_count": 64,
+          "difficulty": {
+            "score": 45.92,
+            "tier": "Intermediate",
+            "event_count": 64,
+            "notes_per_second": 3.6,
+            "avg_fret_shift": 2.79,
+            "max_fret": 7,
+            "chord_ratio": 0.0,
+            "open_note_ratio": 0.219,
+            "string_crossings": 1
+          }
+        }
+      ],
+      "difficulty_tier": "Intermediate"
+    },
+    {
+      "id": "drop_d_riff",
+      "title": "Drop D Engine Riff",
+      "artist": "Overdrive Lab",
+      "description": "Drop D overdriven power-chord riff and chorus drive with Drop D bass.",
+      "bpm": 123.99999173333389,
+      "time_signature": [
+        4,
+        4
+      ],
+      "duration_sec": 15.446,
+      "primary_tuning_id": "drop_d",
+      "midi_file": "drop_d_riff.mid",
+      "chart_file": "drop_d_riff.chart.json",
+      "wav_file": "drop_d_riff.wav",
+      "wav_bytes": 1026960,
+      "arrangements": [
+        {
+          "id": "arr_1_guitar",
+          "name": "Overdrive Guitar (Drop D)",
+          "family": "guitar",
+          "tuning_id": "drop_d",
+          "tuning_name": "Drop D",
+          "note_count": 68,
+          "difficulty": {
+            "score": 49.43,
+            "tier": "Intermediate",
+            "event_count": 40,
+            "notes_per_second": 2.59,
+            "avg_fret_shift": 2.49,
+            "max_fret": 7,
+            "chord_ratio": 0.5,
+            "open_note_ratio": 0.397,
+            "string_crossings": 4
+          }
+        },
+        {
+          "id": "arr_2_bass",
+          "name": "Bass (Drop D)",
+          "family": "bass",
+          "tuning_id": "bass_4_drop_d",
+          "tuning_name": "4-String Bass Drop D",
+          "note_count": 64,
+          "difficulty": {
+            "score": 39.89,
+            "tier": "Intermediate",
+            "event_count": 64,
+            "notes_per_second": 4.14,
+            "avg_fret_shift": 1.59,
+            "max_fret": 5,
+            "chord_ratio": 0.0,
+            "open_note_ratio": 0.562,
+            "string_crossings": 0
+          }
+        }
+      ],
+      "difficulty_tier": "Intermediate"
+    },
+    {
+      "id": "open_g_arpeggio",
+      "title": "Open G Porch Arpeggio",
+      "artist": "Acoustic Lab Ensemble",
+      "description": "Open G steel-string fingerpicking and strummed voicings over electric piano.",
+      "bpm": 96.0,
+      "time_signature": [
+        4,
+        4
+      ],
+      "duration_sec": 14.938,
+      "primary_tuning_id": "open_g",
+      "midi_file": "open_g_arpeggio.mid",
+      "chart_file": "open_g_arpeggio.chart.json",
+      "wav_file": "open_g_arpeggio.wav",
+      "wav_bytes": 994444,
+      "arrangements": [
+        {
+          "id": "arr_1_guitar",
+          "name": "Acoustic Guitar (Open G)",
+          "family": "guitar",
+          "tuning_id": "open_g",
+          "tuning_name": "Open G",
+          "note_count": 51,
+          "difficulty": {
+            "score": 26.58,
+            "tier": "Beginner",
+            "event_count": 36,
+            "notes_per_second": 2.41,
+            "avg_fret_shift": 0.91,
+            "max_fret": 4,
+            "chord_ratio": 0.111,
+            "open_note_ratio": 0.725,
+            "string_crossings": 4
+          }
+        }
+      ],
+      "difficulty_tier": "Beginner"
+    },
+    {
+      "id": "bass_groove_funk",
+      "title": "Four-String Pocket Study",
+      "artist": "Rhythm Section Collective",
+      "description": "Syncopated 4-string bass groove with octave fills and clean guitar stabs.",
+      "bpm": 113.99995440001824,
+      "time_signature": [
+        4,
+        4
+      ],
+      "duration_sec": 12.579,
+      "primary_tuning_id": "bass_4_standard",
+      "midi_file": "bass_groove_funk.mid",
+      "chart_file": "bass_groove_funk.chart.json",
+      "wav_file": "bass_groove_funk.wav",
+      "wav_bytes": 843496,
+      "arrangements": [
+        {
+          "id": "arr_1_bass",
+          "name": "Lead Bass (4-String)",
+          "family": "bass",
+          "tuning_id": "bass_4_standard",
+          "tuning_name": "4-String Bass Standard",
+          "note_count": 48,
+          "difficulty": {
+            "score": 42.78,
+            "tier": "Intermediate",
+            "event_count": 48,
+            "notes_per_second": 3.82,
+            "avg_fret_shift": 1.74,
+            "max_fret": 9,
+            "chord_ratio": 0.0,
+            "open_note_ratio": 0.438,
+            "string_crossings": 1
+          }
+        },
+        {
+          "id": "arr_2_guitar",
+          "name": "Clean Rhythm Guitar",
+          "family": "guitar",
+          "tuning_id": "e_standard",
+          "tuning_name": "E Standard",
+          "note_count": 54,
+          "difficulty": {
+            "score": 27.84,
+            "tier": "Beginner",
+            "event_count": 18,
+            "notes_per_second": 1.43,
+            "avg_fret_shift": 0.22,
+            "max_fret": 5,
+            "chord_ratio": 1.0,
+            "open_note_ratio": 0.222,
+            "string_crossings": 1
+          }
+        }
+      ],
+      "difficulty_tier": "Intermediate"
+    }
+  ]
+}

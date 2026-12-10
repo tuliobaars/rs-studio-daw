@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rs-studio-daw"
+version = "1.0.0"
+description = "Offline-first MIDI, fretboard, audio synthesis, and 3D note highway studio baseline"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+    { name = "Project Contributors", email = "contributors@example.com" },
+]
+dependencies = []
+
+[project.scripts]
+rs-daw = "rs_daw.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rs_daw*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,4959 @@
+{
+  "schema_version": "1.0",
+  "id": "blues_shuffle_e",
+  "title": "Twelve-Bar Studio Shuffle",
+  "artist": "Studio Session Band",
+  "description": "E Standard clean electric guitar shuffle with walking bass and studio kit.",
+  "bpm": 108.0,
+  "time_signature": [
+    4,
+    4
+  ],
+  "duration_sec": 17.7778,
+  "ticks_per_beat": 480,
+  "midi_filename": "blues_shuffle_e.mid",
+  "wav_filename": "blues_shuffle_e.wav",
+  "beats": [
+    {
+      "index": 0,
+      "measure": 1,
+      "beat_in_measure": 1,
+      "tick": 0,
+      "time_sec": 0.0,
+      "is_downbeat": true
+    },
+    {
+      "index": 1,
+      "measure": 1,
+      "beat_in_measure": 2,
+      "tick": 480,
+      "time_sec": 0.5556,
+      "is_downbeat": false
+    },
+    {
+      "index": 2,
+      "measure": 1,
+      "beat_in_measure": 3,
+      "tick": 960,
+      "time_sec": 1.1111,
+      "is_downbeat": false
+    },
+    {
+      "index": 3,
+      "measure": 1,
+      "beat_in_measure": 4,
+      "tick": 1440,
+      "time_sec": 1.6667,
+      "is_downbeat": false
+    },
+    {
+      "index": 4,
+      "measure": 2,
+      "beat_in_measure": 1,
+      "tick": 1920,
+      "time_sec": 2.2222,
+      "is_downbeat": true
+    },
+    {
+      "index": 5,
+      "measure": 2,
+      "beat_in_measure": 2,
+      "tick": 2400,
+      "time_sec": 2.7778,
+      "is_downbeat": false
+    },
+    {
+      "index": 6,
+      "measure": 2,
+      "beat_in_measure": 3,
+      "tick": 2880,
+      "time_sec": 3.3333,
+      "is_downbeat": false
+    },
+    {
+      "index": 7,
+      "measure": 2,
+      "beat_in_measure": 4,
+      "tick": 3360,
+      "time_sec": 3.8889,
+      "is_downbeat": false
+    },
+    {
+      "index": 8,
+      "measure": 3,
+      "beat_in_measure": 1,
+      "tick": 3840,
+      "time_sec": 4.4444,
+      "is_downbeat": true
+    },
+    {
+      "index": 9,
+      "measure": 3,
+      "beat_in_measure": 2,
+      "tick": 4320,
+      "time_sec": 5.0,
+      "is_downbeat": false
+    },
+    {
+      "index": 10,
+      "measure": 3,
+      "beat_in_measure": 3,
+      "tick": 4800,
+      "time_sec": 5.5556,
+      "is_downbeat": false
+    },
+    {
+      "index": 11,
+      "measure": 3,
+      "beat_in_measure": 4,
+      "tick": 5280,
+      "time_sec": 6.1111,
+      "is_downbeat": false
+    },
+    {
+      "index": 12,
+      "measure": 4,
+      "beat_in_measure": 1,
+      "tick": 5760,
+      "time_sec": 6.6667,
+      "is_downbeat": true
+    },
+    {
+      "index": 13,
+      "measure": 4,
+      "beat_in_measure": 2,
+      "tick": 6240,
+      "time_sec": 7.2222,
+      "is_downbeat": false
+    },
+    {
+      "index": 14,
+      "measure": 4,
+      "beat_in_measure": 3,
+      "tick": 6720,
+      "time_sec": 7.7778,
+      "is_downbeat": false
+    },
+    {
+      "index": 15,
+      "measure": 4,
+      "beat_in_measure": 4,
+      "tick": 7200,
+      "time_sec": 8.3333,
+      "is_downbeat": false
+    },
+    {
+      "index": 16,
+      "measure": 5,
+      "beat_in_measure": 1,
+      "tick": 7680,
+      "time_sec": 8.8889,
+      "is_downbeat": true
+    },
+    {
+      "index": 17,
+      "measure": 5,
+      "beat_in_measure": 2,
+      "tick": 8160,
+      "time_sec": 9.4445,
+      "is_downbeat": false
+    },
+    {
+      "index": 18,
+      "measure": 5,
+      "beat_in_measure": 3,
+      "tick": 8640,
+      "time_sec": 10.0,
+      "is_downbeat": false
+    },
+    {
+      "index": 19,
+      "measure": 5,
+      "beat_in_measure": 4,
+      "tick": 9120,
+      "time_sec": 10.5556,
+      "is_downbeat": false
+    },
+    {
+      "index": 20,
+      "measure": 6,
+      "beat_in_measure": 1,
+      "tick": 9600,
+      "time_sec": 11.1111,
+      "is_downbeat": true
+    },
+    {
+      "index": 21,
+      "measure": 6,
+      "beat_in_measure": 2,
+      "tick": 10080,
+      "time_sec": 11.6667,
+      "is_downbeat": false
+    },
+    {
+      "index": 22,
+      "measure": 6,
+      "beat_in_measure": 3,
+      "tick": 10560,
+      "time_sec": 12.2222,
+      "is_downbeat": false
+    },
+    {
+      "index": 23,
+      "measure": 6,
+      "beat_in_measure": 4,
+      "tick": 11040,
+      "time_sec": 12.7778,
+      "is_downbeat": false
+    },
+    {
+      "index": 24,
+      "measure": 7,
+      "beat_in_measure": 1,
+      "tick": 11520,
+      "time_sec": 13.3333,
+      "is_downbeat": true
+    },
+    {
+      "index": 25,
+      "measure": 7,
+      "beat_in_measure": 2,
+      "tick": 12000,
+      "time_sec": 13.8889,
+      "is_downbeat": false
+    },
+    {
+      "index": 26,
+      "measure": 7,
+      "beat_in_measure": 3,
+      "tick": 12480,
+      "time_sec": 14.4445,
+      "is_downbeat": false
+    },
+    {
+      "index": 27,
+      "measure": 7,
+      "beat_in_measure": 4,
+      "tick": 12960,
+      "time_sec": 15.0,
+      "is_downbeat": false
+    },
+    {
+      "index": 28,
+      "measure": 8,
+      "beat_in_measure": 1,
+      "tick": 13440,
+      "time_sec": 15.5556,
+      "is_downbeat": true
+    },
+    {
+      "index": 29,
+      "measure": 8,
+      "beat_in_measure": 2,
+      "tick": 13920,
+      "time_sec": 16.1111,
+      "is_downbeat": false
+    },
+    {
+      "index": 30,
+      "measure": 8,
+      "beat_in_measure": 3,
+      "tick": 14400,
+      "time_sec": 16.6667,
+      "is_downbeat": false
+    },
+    {
+      "index": 31,
+      "measure": 8,
+      "beat_in_measure": 4,
+      "tick": 14880,
+      "time_sec": 17.2222,
+      "is_downbeat": false
+    },
+    {
+      "index": 32,
+      "measure": 9,
+      "beat_in_measure": 1,
+      "tick": 15360,
+      "time_sec": 17.7778,
+      "is_downbeat": true
+    },
+    {
+      "index": 33,
+      "measure": 9,
+      "beat_in_measure": 2,
+      "tick": 15840,
+      "time_sec": 18.3333,
+      "is_downbeat": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec_1",
+      "name": "Intro Riff",
+      "start_sec": 0.0,
+      "end_sec": 8.8889,
+      "start_measure": 1,
+      "end_measure": 4
+    },
+    {
+      "id": "sec_2",
+      "name": "IV-V Turnaround",
+      "start_sec": 8.8889,
+      "end_sec": 13.3333,
+      "start_measure": 5,
+      "end_measure": 6
+    },
+    {
+      "id": "sec_3",
+      "name": "Pentatonic Lead",
+      "start_sec": 13.3333,
+      "end_sec": 17.7778,
+      "start_measure": 7,
+      "end_measure": 8
+    }
+  ],
+  "arrangements": [
+    {
+      "id": "arr_1_guitar",
+      "name": "Lead Guitar (E Standard)",
+      "instrument_family": "guitar",
+      "synth_preset": "plucked_clean",
+      "tuning": {
+        "id": "e_standard",
+        "name": "E Standard",
+        "instrument_type": "guitar",
+        "string_count": 6,
+        "open_pitches": [
+          40,
+          45,
+          50,
+          55,
+          59,
+          64
+        ],
+        "open_notes": [
+          "E2",
+          "A2",
+          "D3",
+          "G3",
+          "B3",
+          "E4"
+        ],
+        "max_fret": 22,
+        "lane_colors": [
+          "#e5484d",
+          "#f5c542",
+          "#3b82f6",
+          "#f97316",
+          "#22c55e",
+          "#a855f7"
+        ],
+        "description": "Standard 6-string guitar tuning (E2-A2-D3-G3-B3-E4)."
+      },
+      "track_index": 1,
+      "note_count": 113,
+      "notes": [
+        {
+          "id": "n_1",
+          "time_sec": 0.0,
+          "duration_sec": 0.2338,
+          "tick": 0,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_1",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_2",
+          "time_sec": 0.0,
+          "duration_sec": 0.2338,
+          "tick": 0,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 98,
+          "chord_id": "ch_1",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_3",
+          "time_sec": 0.2778,
+          "duration_sec": 0.1782,
+          "tick": 240,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_2",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_4",
+          "time_sec": 0.2778,
+          "duration_sec": 0.1782,
+          "tick": 240,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_2",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_5",
+          "time_sec": 0.5556,
+          "duration_sec": 0.2338,
+          "tick": 480,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_3",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_6",
+          "time_sec": 0.5556,
+          "duration_sec": 0.2338,
+          "tick": 480,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 49,
+          "velocity": 98,
+          "chord_id": "ch_3",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_7",
+          "time_sec": 0.8333,
+          "duration_sec": 0.1782,
+          "tick": 720,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_4",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_8",
+          "time_sec": 0.8333,
+          "duration_sec": 0.1782,
+          "tick": 720,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_4",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_9",
+          "time_sec": 1.1111,
+          "duration_sec": 0.2338,
+          "tick": 960,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_5",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_10",
+          "time_sec": 1.1111,
+          "duration_sec": 0.2338,
+          "tick": 960,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 98,
+          "chord_id": "ch_5",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_11",
+          "time_sec": 1.3889,
+          "duration_sec": 0.1782,
+          "tick": 1200,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_6",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_12",
+          "time_sec": 1.3889,
+          "duration_sec": 0.1782,
+          "tick": 1200,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_6",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_13",
+          "time_sec": 1.6667,
+          "duration_sec": 0.2338,
+          "tick": 1440,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_7",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_14",
+          "time_sec": 1.6667,
+          "duration_sec": 0.2338,
+          "tick": 1440,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 49,
+          "velocity": 98,
+          "chord_id": "ch_7",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_15",
+          "time_sec": 1.9444,
+          "duration_sec": 0.1782,
+          "tick": 1680,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_8",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_16",
+          "time_sec": 1.9444,
+          "duration_sec": 0.1782,
+          "tick": 1680,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_8",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_17",
+          "time_sec": 2.2222,
+          "duration_sec": 0.2338,
+          "tick": 1920,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_9",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_18",
+          "time_sec": 2.2222,
+          "duration_sec": 0.2338,
+          "tick": 1920,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 98,
+          "chord_id": "ch_9",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_19",
+          "time_sec": 2.5,
+          "duration_sec": 0.1782,
+          "tick": 2160,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_10",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_20",
+          "time_sec": 2.5,
+          "duration_sec": 0.1782,
+          "tick": 2160,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_10",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_21",
+          "time_sec": 2.7778,
+          "duration_sec": 0.2338,
+          "tick": 2400,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_11",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_22",
+          "time_sec": 2.7778,
+          "duration_sec": 0.2338,
+          "tick": 2400,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 49,
+          "velocity": 98,
+          "chord_id": "ch_11",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_23",
+          "time_sec": 3.0556,
+          "duration_sec": 0.1782,
+          "tick": 2640,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_12",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_24",
+          "time_sec": 3.0556,
+          "duration_sec": 0.1782,
+          "tick": 2640,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_12",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_25",
+          "time_sec": 3.3333,
+          "duration_sec": 0.2338,
+          "tick": 2880,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_13",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_26",
+          "time_sec": 3.3333,
+          "duration_sec": 0.2338,
+          "tick": 2880,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 98,
+          "chord_id": "ch_13",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_27",
+          "time_sec": 3.6111,
+          "duration_sec": 0.1782,
+          "tick": 3120,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_14",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_28",
+          "time_sec": 3.6111,
+          "duration_sec": 0.1782,
+          "tick": 3120,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_14",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_29",
+          "time_sec": 3.8889,
+          "duration_sec": 0.2338,
+          "tick": 3360,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_15",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_30",
+          "time_sec": 3.8889,
+          "duration_sec": 0.2338,
+          "tick": 3360,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 49,
+          "velocity": 98,
+          "chord_id": "ch_15",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_31",
+          "time_sec": 4.1667,
+          "duration_sec": 0.1782,
+          "tick": 3600,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_16",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_32",
+          "time_sec": 4.1667,
+          "duration_sec": 0.1782,
+          "tick": 3600,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_16",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_33",
+          "time_sec": 4.4444,
+          "duration_sec": 0.2338,
+          "tick": 3840,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_17",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_34",
+          "time_sec": 4.4444,
+          "duration_sec": 0.2338,
+          "tick": 3840,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 98,
+          "chord_id": "ch_17",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_35",
+          "time_sec": 4.7222,
+          "duration_sec": 0.1782,
+          "tick": 4080,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_18",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_36",
+          "time_sec": 4.7222,
+          "duration_sec": 0.1782,
+          "tick": 4080,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_18",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_37",
+          "time_sec": 5.0,
+          "duration_sec": 0.2338,
+          "tick": 4320,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_19",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_38",
+          "time_sec": 5.0,
+          "duration_sec": 0.2338,
+          "tick": 4320,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 49,
+          "velocity": 98,
+          "chord_id": "ch_19",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_39",
+          "time_sec": 5.2778,
+          "duration_sec": 0.1782,
+          "tick": 4560,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_20",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_40",
+          "time_sec": 5.2778,
+          "duration_sec": 0.1782,
+          "tick": 4560,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_20",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_41",
+          "time_sec": 5.5556,
+          "duration_sec": 0.2338,
+          "tick": 4800,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_21",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_42",
+          "time_sec": 5.5556,
+          "duration_sec": 0.2338,
+          "tick": 4800,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 98,
+          "chord_id": "ch_21",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_43",
+          "time_sec": 5.8333,
+          "duration_sec": 0.1782,
+          "tick": 5040,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_22",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_44",
+          "time_sec": 5.8333,
+          "duration_sec": 0.1782,
+          "tick": 5040,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_22",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_45",
+          "time_sec": 6.1111,
+          "duration_sec": 0.2338,
+          "tick": 5280,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_23",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_46",
+          "time_sec": 6.1111,
+          "duration_sec": 0.2338,
+          "tick": 5280,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 49,
+          "velocity": 98,
+          "chord_id": "ch_23",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_47",
+          "time_sec": 6.3889,
+          "duration_sec": 0.1782,
+          "tick": 5520,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_24",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_48",
+          "time_sec": 6.3889,
+          "duration_sec": 0.1782,
+          "tick": 5520,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_24",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_49",
+          "time_sec": 6.6667,
+          "duration_sec": 0.2338,
+          "tick": 5760,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_25",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_50",
+          "time_sec": 6.6667,
+          "duration_sec": 0.2338,
+          "tick": 5760,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 98,
+          "chord_id": "ch_25",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_51",
+          "time_sec": 6.9445,
+          "duration_sec": 0.1782,
+          "tick": 6000,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_26",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_52",
+          "time_sec": 6.9445,
+          "duration_sec": 0.1782,
+          "tick": 6000,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_26",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_53",
+          "time_sec": 7.2222,
+          "duration_sec": 0.2338,
+          "tick": 6240,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_27",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_54",
+          "time_sec": 7.2222,
+          "duration_sec": 0.2338,
+          "tick": 6240,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 49,
+          "velocity": 98,
+          "chord_id": "ch_27",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_55",
+          "time_sec": 7.5,
+          "duration_sec": 0.1782,
+          "tick": 6480,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_28",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_56",
+          "time_sec": 7.5,
+          "duration_sec": 0.1782,
+          "tick": 6480,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_28",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_57",
+          "time_sec": 7.7778,
+          "duration_sec": 0.2338,
+          "tick": 6720,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_29",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_58",
+          "time_sec": 7.7778,
+          "duration_sec": 0.2338,
+          "tick": 6720,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 98,
+          "chord_id": "ch_29",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_59",
+          "time_sec": 8.0556,
+          "duration_sec": 0.1782,
+          "tick": 6960,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_30",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_60",
+          "time_sec": 8.0556,
+          "duration_sec": 0.1782,
+          "tick": 6960,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_30",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_61",
+          "time_sec": 8.3333,
+          "duration_sec": 0.2338,
+          "tick": 7200,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 102,
+          "chord_id": "ch_31",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_62",
+          "time_sec": 8.3333,
+          "duration_sec": 0.2338,
+          "tick": 7200,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 49,
+          "velocity": 98,
+          "chord_id": "ch_31",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_63",
+          "time_sec": 8.6111,
+          "duration_sec": 0.1782,
+          "tick": 7440,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 86,
+          "chord_id": "ch_32",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_64",
+          "time_sec": 8.6111,
+          "duration_sec": 0.1782,
+          "tick": 7440,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 82,
+          "chord_id": "ch_32",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_65",
+          "time_sec": 8.8889,
+          "duration_sec": 0.2338,
+          "tick": 7680,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 102,
+          "chord_id": "ch_33",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_66",
+          "time_sec": 8.8889,
+          "duration_sec": 0.2338,
+          "tick": 7680,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 98,
+          "chord_id": "ch_33",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_67",
+          "time_sec": 9.1667,
+          "duration_sec": 0.1782,
+          "tick": 7920,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 86,
+          "chord_id": "ch_34",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_68",
+          "time_sec": 9.1667,
+          "duration_sec": 0.1782,
+          "tick": 7920,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 82,
+          "chord_id": "ch_34",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_69",
+          "time_sec": 9.4445,
+          "duration_sec": 0.2338,
+          "tick": 8160,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 102,
+          "chord_id": "ch_35",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_70",
+          "time_sec": 9.4445,
+          "duration_sec": 0.2338,
+          "tick": 8160,
+          "string_index": 2,
+          "fret": 4,
+          "pitch": 54,
+          "velocity": 98,
+          "chord_id": "ch_35",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_71",
+          "time_sec": 9.7222,
+          "duration_sec": 0.1782,
+          "tick": 8400,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 86,
+          "chord_id": "ch_36",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_72",
+          "time_sec": 9.7222,
+          "duration_sec": 0.1782,
+          "tick": 8400,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 82,
+          "chord_id": "ch_36",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_73",
+          "time_sec": 10.0,
+          "duration_sec": 0.2338,
+          "tick": 8640,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 102,
+          "chord_id": "ch_37",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_74",
+          "time_sec": 10.0,
+          "duration_sec": 0.2338,
+          "tick": 8640,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 98,
+          "chord_id": "ch_37",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_75",
+          "time_sec": 10.2778,
+          "duration_sec": 0.1782,
+          "tick": 8880,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 86,
+          "chord_id": "ch_38",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_76",
+          "time_sec": 10.2778,
+          "duration_sec": 0.1782,
+          "tick": 8880,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 82,
+          "chord_id": "ch_38",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_77",
+          "time_sec": 10.5556,
+          "duration_sec": 0.2338,
+          "tick": 9120,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 102,
+          "chord_id": "ch_39",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_78",
+          "time_sec": 10.5556,
+          "duration_sec": 0.2338,
+          "tick": 9120,
+          "string_index": 2,
+          "fret": 4,
+          "pitch": 54,
+          "velocity": 98,
+          "chord_id": "ch_39",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_79",
+          "time_sec": 10.8333,
+          "duration_sec": 0.1782,
+          "tick": 9360,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 86,
+          "chord_id": "ch_40",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_80",
+          "time_sec": 10.8333,
+          "duration_sec": 0.1782,
+          "tick": 9360,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 82,
+          "chord_id": "ch_40",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_81",
+          "time_sec": 11.1111,
+          "duration_sec": 0.2338,
+          "tick": 9600,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 102,
+          "chord_id": "ch_41",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_82",
+          "time_sec": 11.1111,
+          "duration_sec": 0.2338,
+          "tick": 9600,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 98,
+          "chord_id": "ch_41",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_83",
+          "time_sec": 11.3889,
+          "duration_sec": 0.1782,
+          "tick": 9840,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 86,
+          "chord_id": "ch_42",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_84",
+          "time_sec": 11.3889,
+          "duration_sec": 0.1782,
+          "tick": 9840,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 82,
+          "chord_id": "ch_42",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_85",
+          "time_sec": 11.6667,
+          "duration_sec": 0.2338,
+          "tick": 10080,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 102,
+          "chord_id": "ch_43",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_86",
+          "time_sec": 11.6667,
+          "duration_sec": 0.2338,
+          "tick": 10080,
+          "string_index": 2,
+          "fret": 4,
+          "pitch": 54,
+          "velocity": 98,
+          "chord_id": "ch_43",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_87",
+          "time_sec": 11.9445,
+          "duration_sec": 0.1782,
+          "tick": 10320,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 86,
+          "chord_id": "ch_44",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_88",
+          "time_sec": 11.9445,
+          "duration_sec": 0.1782,
+          "tick": 10320,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 82,
+          "chord_id": "ch_44",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_89",
+          "time_sec": 12.2222,
+          "duration_sec": 0.2338,
+          "tick": 10560,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 102,
+          "chord_id": "ch_45",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_90",
+          "time_sec": 12.2222,
+          "duration_sec": 0.2338,
+          "tick": 10560,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 98,
+          "chord_id": "ch_45",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_91",
+          "time_sec": 12.5,
+          "duration_sec": 0.1782,
+          "tick": 10800,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 86,
+          "chord_id": "ch_46",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_92",
+          "time_sec": 12.5,
+          "duration_sec": 0.1782,
+          "tick": 10800,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 82,
+          "chord_id": "ch_46",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_93",
+          "time_sec": 12.7778,
+          "duration_sec": 0.2338,
+          "tick": 11040,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 102,
+          "chord_id": "ch_47",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_94",
+          "time_sec": 12.7778,
+          "duration_sec": 0.2338,
+          "tick": 11040,
+          "string_index": 2,
+          "fret": 4,
+          "pitch": 54,
+          "velocity": 98,
+          "chord_id": "ch_47",
+          "chord_name": null,
+          "technique": "chord"
+        },
+        {
+          "id": "n_95",
+          "time_sec": 13.0556,
+          "duration_sec": 0.1782,
+          "tick": 11280,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 86,
+          "chord_id": "ch_48",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_96",
+          "time_sec": 13.0556,
+          "duration_sec": 0.1782,
+          "tick": 11280,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 82,
+          "chord_id": "ch_48",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_97",
+          "time_sec": 13.3333,
+          "duration_sec": 0.4722,
+          "tick": 11520,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 108,
+          "chord_id": "ch_49",
+          "chord_name": "B5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_98",
+          "time_sec": 13.3333,
+          "duration_sec": 0.4722,
+          "tick": 11520,
+          "string_index": 2,
+          "fret": 4,
+          "pitch": 54,
+          "velocity": 104,
+          "chord_id": "ch_49",
+          "chord_name": "B5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_99",
+          "time_sec": 13.8889,
+          "duration_sec": 0.4722,
+          "tick": 12000,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 45,
+          "velocity": 106,
+          "chord_id": "ch_50",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_100",
+          "time_sec": 13.8889,
+          "duration_sec": 0.4722,
+          "tick": 12000,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 102,
+          "chord_id": "ch_50",
+          "chord_name": "A5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_101",
+          "time_sec": 14.4445,
+          "duration_sec": 0.2338,
+          "tick": 12480,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 98,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_102",
+          "time_sec": 14.7222,
+          "duration_sec": 0.2338,
+          "tick": 12720,
+          "string_index": 3,
+          "fret": 0,
+          "pitch": 55,
+          "velocity": 98,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_103",
+          "time_sec": 15.0,
+          "duration_sec": 0.2338,
+          "tick": 12960,
+          "string_index": 3,
+          "fret": 2,
+          "pitch": 57,
+          "velocity": 98,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_104",
+          "time_sec": 15.2778,
+          "duration_sec": 0.2338,
+          "tick": 13200,
+          "string_index": 4,
+          "fret": 0,
+          "pitch": 59,
+          "velocity": 98,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_105",
+          "time_sec": 15.5556,
+          "duration_sec": 0.2338,
+          "tick": 13440,
+          "string_index": 5,
+          "fret": 0,
+          "pitch": 64,
+          "velocity": 100,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_106",
+          "time_sec": 15.8333,
+          "duration_sec": 0.2338,
+          "tick": 13680,
+          "string_index": 4,
+          "fret": 3,
+          "pitch": 62,
+          "velocity": 100,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_107",
+          "time_sec": 16.1111,
+          "duration_sec": 0.2338,
+          "tick": 13920,
+          "string_index": 4,
+          "fret": 0,
+          "pitch": 59,
+          "velocity": 100,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_108",
+          "time_sec": 16.3889,
+          "duration_sec": 0.2338,
+          "tick": 14160,
+          "string_index": 3,
+          "fret": 2,
+          "pitch": 57,
+          "velocity": 100,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_109",
+          "time_sec": 16.6667,
+          "duration_sec": 0.2338,
+          "tick": 14400,
+          "string_index": 3,
+          "fret": 0,
+          "pitch": 55,
+          "velocity": 100,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_110",
+          "time_sec": 16.9445,
+          "duration_sec": 0.2338,
+          "tick": 14640,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 100,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_111",
+          "time_sec": 17.2222,
+          "duration_sec": 0.5556,
+          "tick": 14880,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 40,
+          "velocity": 112,
+          "chord_id": "ch_51",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_112",
+          "time_sec": 17.2222,
+          "duration_sec": 0.5556,
+          "tick": 14880,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 47,
+          "velocity": 108,
+          "chord_id": "ch_51",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        },
+        {
+          "id": "n_113",
+          "time_sec": 17.2222,
+          "duration_sec": 0.5556,
+          "tick": 14880,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 52,
+          "velocity": 104,
+          "chord_id": "ch_51",
+          "chord_name": "E5",
+          "technique": "power_chord"
+        }
+      ],
+      "difficulty": {
+        "score": 43.88,
+        "tier": "Intermediate",
+        "event_count": 61,
+        "notes_per_second": 3.43,
+        "avg_fret_shift": 1.13,
+        "max_fret": 4,
+        "chord_ratio": 0.836,
+        "open_note_ratio": 0.487,
+        "string_crossings": 0
+      },
+      "chord_symbols": [
+        "E5",
+        "A5",
+        "B5"
+      ]
+    },
+    {
+      "id": "arr_2_bass",
+      "name": "Bass (4-String)",
+      "instrument_family": "bass",
+      "synth_preset": "bass_finger",
+      "tuning": {
+        "id": "bass_4_standard",
+        "name": "4-String Bass Standard",
+        "instrument_type": "bass",
+        "string_count": 4,
+        "open_pitches": [
+          28,
+          33,
+          38,
+          43
+        ],
+        "open_notes": [
+          "E1",
+          "A1",
+          "D2",
+          "G2"
+        ],
+        "max_fret": 20,
+        "lane_colors": [
+          "#e5484d",
+          "#f5c542",
+          "#3b82f6",
+          "#f97316"
+        ],
+        "description": "Standard 4-string electric bass tuning (E1-A1-D2-G2)."
+      },
+      "track_index": 2,
+      "note_count": 64,
+      "notes": [
+        {
+          "id": "n_1",
+          "time_sec": 0.0,
+          "duration_sec": 0.2338,
+          "tick": 0,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 28,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_2",
+          "time_sec": 0.2778,
+          "duration_sec": 0.2338,
+          "tick": 240,
+          "string_index": 0,
+          "fret": 4,
+          "pitch": 32,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_3",
+          "time_sec": 0.5556,
+          "duration_sec": 0.2338,
+          "tick": 480,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 35,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_4",
+          "time_sec": 0.8333,
+          "duration_sec": 0.2338,
+          "tick": 720,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_5",
+          "time_sec": 1.1111,
+          "duration_sec": 0.2338,
+          "tick": 960,
+          "string_index": 2,
+          "fret": 0,
+          "pitch": 38,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_6",
+          "time_sec": 1.3889,
+          "duration_sec": 0.2338,
+          "tick": 1200,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_7",
+          "time_sec": 1.6667,
+          "duration_sec": 0.2338,
+          "tick": 1440,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 35,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_8",
+          "time_sec": 1.9444,
+          "duration_sec": 0.2338,
+          "tick": 1680,
+          "string_index": 0,
+          "fret": 4,
+          "pitch": 32,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_9",
+          "time_sec": 2.2222,
+          "duration_sec": 0.2338,
+          "tick": 1920,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 28,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_10",
+          "time_sec": 2.5,
+          "duration_sec": 0.2338,
+          "tick": 2160,
+          "string_index": 0,
+          "fret": 4,
+          "pitch": 32,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_11",
+          "time_sec": 2.7778,
+          "duration_sec": 0.2338,
+          "tick": 2400,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 35,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_12",
+          "time_sec": 3.0556,
+          "duration_sec": 0.2338,
+          "tick": 2640,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_13",
+          "time_sec": 3.3333,
+          "duration_sec": 0.2338,
+          "tick": 2880,
+          "string_index": 2,
+          "fret": 0,
+          "pitch": 38,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_14",
+          "time_sec": 3.6111,
+          "duration_sec": 0.2338,
+          "tick": 3120,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_15",
+          "time_sec": 3.8889,
+          "duration_sec": 0.2338,
+          "tick": 3360,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 35,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_16",
+          "time_sec": 4.1667,
+          "duration_sec": 0.2338,
+          "tick": 3600,
+          "string_index": 0,
+          "fret": 4,
+          "pitch": 32,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_17",
+          "time_sec": 4.4444,
+          "duration_sec": 0.2338,
+          "tick": 3840,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 28,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_18",
+          "time_sec": 4.7222,
+          "duration_sec": 0.2338,
+          "tick": 4080,
+          "string_index": 0,
+          "fret": 4,
+          "pitch": 32,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_19",
+          "time_sec": 5.0,
+          "duration_sec": 0.2338,
+          "tick": 4320,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 35,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_20",
+          "time_sec": 5.2778,
+          "duration_sec": 0.2338,
+          "tick": 4560,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_21",
+          "time_sec": 5.5556,
+          "duration_sec": 0.2338,
+          "tick": 4800,
+          "string_index": 2,
+          "fret": 0,
+          "pitch": 38,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_22",
+          "time_sec": 5.8333,
+          "duration_sec": 0.2338,
+          "tick": 5040,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_23",
+          "time_sec": 6.1111,
+          "duration_sec": 0.2338,
+          "tick": 5280,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 35,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_24",
+          "time_sec": 6.3889,
+          "duration_sec": 0.2338,
+          "tick": 5520,
+          "string_index": 0,
+          "fret": 4,
+          "pitch": 32,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_25",
+          "time_sec": 6.6667,
+          "duration_sec": 0.2338,
+          "tick": 5760,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 28,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_26",
+          "time_sec": 6.9445,
+          "duration_sec": 0.2338,
+          "tick": 6000,
+          "string_index": 0,
+          "fret": 4,
+          "pitch": 32,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_27",
+          "time_sec": 7.2222,
+          "duration_sec": 0.2338,
+          "tick": 6240,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 35,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_28",
+          "time_sec": 7.5,
+          "duration_sec": 0.2338,
+          "tick": 6480,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_29",
+          "time_sec": 7.7778,
+          "duration_sec": 0.2338,
+          "tick": 6720,
+          "string_index": 2,
+          "fret": 0,
+          "pitch": 38,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_30",
+          "time_sec": 8.0556,
+          "duration_sec": 0.2338,
+          "tick": 6960,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_31",
+          "time_sec": 8.3333,
+          "duration_sec": 0.2338,
+          "tick": 7200,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 35,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_32",
+          "time_sec": 8.6111,
+          "duration_sec": 0.2338,
+          "tick": 7440,
+          "string_index": 0,
+          "fret": 4,
+          "pitch": 32,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_33",
+          "time_sec": 8.8889,
+          "duration_sec": 0.2338,
+          "tick": 7680,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 33,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_34",
+          "time_sec": 9.1667,
+          "duration_sec": 0.2338,
+          "tick": 7920,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_35",
+          "time_sec": 9.4445,
+          "duration_sec": 0.2338,
+          "tick": 8160,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 40,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_36",
+          "time_sec": 9.7222,
+          "duration_sec": 0.2338,
+          "tick": 8400,
+          "string_index": 2,
+          "fret": 4,
+          "pitch": 42,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_37",
+          "time_sec": 10.0,
+          "duration_sec": 0.2338,
+          "tick": 8640,
+          "string_index": 3,
+          "fret": 0,
+          "pitch": 43,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_38",
+          "time_sec": 10.2778,
+          "duration_sec": 0.2338,
+          "tick": 8880,
+          "string_index": 2,
+          "fret": 4,
+          "pitch": 42,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_39",
+          "time_sec": 10.5556,
+          "duration_sec": 0.2338,
+          "tick": 9120,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 40,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_40",
+          "time_sec": 10.8333,
+          "duration_sec": 0.2338,
+          "tick": 9360,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_41",
+          "time_sec": 11.1111,
+          "duration_sec": 0.2338,
+          "tick": 9600,
+          "string_index": 1,
+          "fret": 0,
+          "pitch": 33,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_42",
+          "time_sec": 11.3889,
+          "duration_sec": 0.2338,
+          "tick": 9840,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_43",
+          "time_sec": 11.6667,
+          "duration_sec": 0.2338,
+          "tick": 10080,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 40,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_44",
+          "time_sec": 11.9445,
+          "duration_sec": 0.2338,
+          "tick": 10320,
+          "string_index": 2,
+          "fret": 4,
+          "pitch": 42,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_45",
+          "time_sec": 12.2222,
+          "duration_sec": 0.2338,
+          "tick": 10560,
+          "string_index": 3,
+          "fret": 0,
+          "pitch": 43,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_46",
+          "time_sec": 12.5,
+          "duration_sec": 0.2338,
+          "tick": 10800,
+          "string_index": 2,
+          "fret": 4,
+          "pitch": 42,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_47",
+          "time_sec": 12.7778,
+          "duration_sec": 0.2338,
+          "tick": 11040,
+          "string_index": 2,
+          "fret": 2,
+          "pitch": 40,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_48",
+          "time_sec": 13.0556,
+          "duration_sec": 0.2338,
+          "tick": 11280,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_49",
+          "time_sec": 13.3333,
+          "duration_sec": 0.2338,
+          "tick": 11520,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 35,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_50",
+          "time_sec": 13.6111,
+          "duration_sec": 0.2338,
+          "tick": 11760,
+          "string_index": 2,
+          "fret": 1,
+          "pitch": 39,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_51",
+          "time_sec": 13.8889,
+          "duration_sec": 0.2338,
+          "tick": 12000,
+          "string_index": 2,
+          "fret": 4,
+          "pitch": 42,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_52",
+          "time_sec": 14.1667,
+          "duration_sec": 0.2338,
+          "tick": 12240,
+          "string_index": 2,
+          "fret": 6,
+          "pitch": 44,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_53",
+          "time_sec": 14.4445,
+          "duration_sec": 0.2338,
+          "tick": 12480,
+          "string_index": 2,
+          "fret": 7,
+          "pitch": 45,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_54",
+          "time_sec": 14.7222,
+          "duration_sec": 0.2338,
+          "tick": 12720,
+          "string_index": 2,
+          "fret": 6,
+          "pitch": 44,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_55",
+          "time_sec": 15.0,
+          "duration_sec": 0.2338,
+          "tick": 12960,
+          "string_index": 2,
+          "fret": 4,
+          "pitch": 42,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_56",
+          "time_sec": 15.2778,
+          "duration_sec": 0.2338,
+          "tick": 13200,
+          "string_index": 2,
+          "fret": 1,
+          "pitch": 39,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_57",
+          "time_sec": 15.5556,
+          "duration_sec": 0.2338,
+          "tick": 13440,
+          "string_index": 0,
+          "fret": 0,
+          "pitch": 28,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_58",
+          "time_sec": 15.8333,
+          "duration_sec": 0.2338,
+          "tick": 13680,
+          "string_index": 0,
+          "fret": 4,
+          "pitch": 32,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_59",
+          "time_sec": 16.1111,
+          "duration_sec": 0.2338,
+          "tick": 13920,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 35,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_60",
+          "time_sec": 16.3889,
+          "duration_sec": 0.2338,
+          "tick": 14160,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_61",
+          "time_sec": 16.6667,
+          "duration_sec": 0.2338,
+          "tick": 14400,
+          "string_index": 2,
+          "fret": 0,
+          "pitch": 38,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "open"
+        },
+        {
+          "id": "n_62",
+          "time_sec": 16.9445,
+          "duration_sec": 0.2338,
+          "tick": 14640,
+          "string_index": 1,
+          "fret": 4,
+          "pitch": 37,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_63",
+          "time_sec": 17.2222,
+          "duration_sec": 0.2338,
+          "tick": 14880,
+          "string_index": 1,
+          "fret": 2,
+          "pitch": 35,
+          "velocity": 94,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        },
+        {
+          "id": "n_64",
+          "time_sec": 17.5,
+          "duration_sec": 0.2338,
+          "tick": 15120,
+          "string_index": 0,
+          "fret": 4,
+          "pitch": 32,
+          "velocity": 80,
+          "chord_id": null,
+          "chord_name": null,
+          "technique": "standard"
+        }
+      ],
+      "difficulty": {
+        "score": 45.92,
+        "tier": "Intermediate",
+        "event_count": 64,
+        "notes_per_second": 3.6,
+        "avg_fret_shift": 2.79,
+        "max_fret": 7,
+        "chord_ratio": 0.0,
+        "open_note_ratio": 0.219,
+        "string_crossings": 1
+      },
+      "chord_symbols": []
+    }
+  ],
+  "backing_events": [
+    {
+      "time_sec": 0.0,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 0.0,
+      "duration_sec": 0.2338,
+      "pitch": 47,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 0.0,
+      "duration_sec": 0.2338,
+      "pitch": 28,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 0.0,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 0.0,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 0.0,
+      "duration_sec": 0.2778,
+      "pitch": 49,
+      "velocity": 102,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 0.2778,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 0.2778,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 0.2778,
+      "duration_sec": 0.2338,
+      "pitch": 32,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 0.2778,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 0.5556,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 0.5556,
+      "duration_sec": 0.2338,
+      "pitch": 49,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 0.5556,
+      "duration_sec": 0.2338,
+      "pitch": 35,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 0.5556,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 0.5556,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 0.8333,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 0.8333,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 0.8333,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 0.8333,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 1.1111,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 1.1111,
+      "duration_sec": 0.2338,
+      "pitch": 47,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 1.1111,
+      "duration_sec": 0.2338,
+      "pitch": 38,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 1.1111,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 1.1111,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 1.3889,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 1.3889,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 1.3889,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 1.3889,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 1.6667,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 1.6667,
+      "duration_sec": 0.2338,
+      "pitch": 49,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 1.6667,
+      "duration_sec": 0.2338,
+      "pitch": 35,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 1.6667,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 1.6667,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 1.9444,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 1.9444,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 1.9444,
+      "duration_sec": 0.2338,
+      "pitch": 32,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 1.9444,
+      "duration_sec": 0.1389,
+      "pitch": 46,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 2.2222,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 2.2222,
+      "duration_sec": 0.2338,
+      "pitch": 47,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 2.2222,
+      "duration_sec": 0.2338,
+      "pitch": 28,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 2.2222,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 2.2222,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 2.5,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 2.5,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 2.5,
+      "duration_sec": 0.2338,
+      "pitch": 32,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 2.5,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 2.7778,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 2.7778,
+      "duration_sec": 0.2338,
+      "pitch": 49,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 2.7778,
+      "duration_sec": 0.2338,
+      "pitch": 35,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 2.7778,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 2.7778,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 3.0556,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 3.0556,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 3.0556,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 3.0556,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 3.3333,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 3.3333,
+      "duration_sec": 0.2338,
+      "pitch": 47,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 3.3333,
+      "duration_sec": 0.2338,
+      "pitch": 38,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 3.3333,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 3.3333,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 3.6111,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 3.6111,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 3.6111,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 3.6111,
+      "duration_sec": 0.1111,
+      "pitch": 36,
+      "velocity": 92,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 3.6111,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 3.8889,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 3.8889,
+      "duration_sec": 0.2338,
+      "pitch": 49,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 3.8889,
+      "duration_sec": 0.2338,
+      "pitch": 35,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 3.8889,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 3.8889,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 4.1667,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 4.1667,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 4.1667,
+      "duration_sec": 0.2338,
+      "pitch": 32,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 4.1667,
+      "duration_sec": 0.1389,
+      "pitch": 46,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 4.4444,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 4.4444,
+      "duration_sec": 0.2338,
+      "pitch": 47,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 4.4444,
+      "duration_sec": 0.2338,
+      "pitch": 28,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 4.4444,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 4.4444,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 4.7222,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 4.7222,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 4.7222,
+      "duration_sec": 0.2338,
+      "pitch": 32,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 4.7222,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 5.0,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 5.0,
+      "duration_sec": 0.2338,
+      "pitch": 49,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 5.0,
+      "duration_sec": 0.2338,
+      "pitch": 35,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 5.0,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 5.0,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 5.2778,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 5.2778,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 5.2778,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 5.2778,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 5.5556,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 5.5556,
+      "duration_sec": 0.2338,
+      "pitch": 47,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 5.5556,
+      "duration_sec": 0.2338,
+      "pitch": 38,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 5.5556,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 5.5556,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 5.8333,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 5.8333,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 5.8333,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 5.8333,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 6.1111,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 6.1111,
+      "duration_sec": 0.2338,
+      "pitch": 49,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 6.1111,
+      "duration_sec": 0.2338,
+      "pitch": 35,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 6.1111,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 6.1111,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 6.3889,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 6.3889,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 6.3889,
+      "duration_sec": 0.2338,
+      "pitch": 32,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 6.3889,
+      "duration_sec": 0.1389,
+      "pitch": 46,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 6.6667,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 6.6667,
+      "duration_sec": 0.2338,
+      "pitch": 47,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 6.6667,
+      "duration_sec": 0.2338,
+      "pitch": 28,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 6.6667,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 6.6667,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 6.9445,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 6.9445,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 6.9445,
+      "duration_sec": 0.2338,
+      "pitch": 32,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 6.9445,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 7.2222,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 7.2222,
+      "duration_sec": 0.2338,
+      "pitch": 49,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 7.2222,
+      "duration_sec": 0.2338,
+      "pitch": 35,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 7.2222,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 7.2222,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 7.5,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 7.5,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 7.5,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 7.5,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 7.7778,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 7.7778,
+      "duration_sec": 0.2338,
+      "pitch": 47,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 7.7778,
+      "duration_sec": 0.2338,
+      "pitch": 38,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 7.7778,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 7.7778,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 8.0556,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 8.0556,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 8.0556,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 8.0556,
+      "duration_sec": 0.1111,
+      "pitch": 36,
+      "velocity": 92,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 8.0556,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 8.3333,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 8.3333,
+      "duration_sec": 0.2338,
+      "pitch": 49,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 8.3333,
+      "duration_sec": 0.2338,
+      "pitch": 35,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 8.3333,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 8.3333,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 8.6111,
+      "duration_sec": 0.1782,
+      "pitch": 40,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 8.6111,
+      "duration_sec": 0.1782,
+      "pitch": 47,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 8.6111,
+      "duration_sec": 0.2338,
+      "pitch": 32,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 8.6111,
+      "duration_sec": 0.1389,
+      "pitch": 46,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 8.8889,
+      "duration_sec": 0.2338,
+      "pitch": 45,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 8.8889,
+      "duration_sec": 0.2338,
+      "pitch": 52,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 8.8889,
+      "duration_sec": 0.2338,
+      "pitch": 33,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 8.8889,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 8.8889,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 8.8889,
+      "duration_sec": 0.2778,
+      "pitch": 49,
+      "velocity": 102,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 9.1667,
+      "duration_sec": 0.1782,
+      "pitch": 45,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 9.1667,
+      "duration_sec": 0.1782,
+      "pitch": 52,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 9.1667,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 9.1667,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 9.4445,
+      "duration_sec": 0.2338,
+      "pitch": 45,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 9.4445,
+      "duration_sec": 0.2338,
+      "pitch": 54,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 9.4445,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 9.4445,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 9.4445,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 9.7222,
+      "duration_sec": 0.1782,
+      "pitch": 45,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 9.7222,
+      "duration_sec": 0.1782,
+      "pitch": 52,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 9.7222,
+      "duration_sec": 0.2338,
+      "pitch": 42,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 9.7222,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 10.0,
+      "duration_sec": 0.2338,
+      "pitch": 45,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 10.0,
+      "duration_sec": 0.2338,
+      "pitch": 52,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 10.0,
+      "duration_sec": 0.2338,
+      "pitch": 43,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 10.0,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 10.0,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 10.2778,
+      "duration_sec": 0.1782,
+      "pitch": 45,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 10.2778,
+      "duration_sec": 0.1782,
+      "pitch": 52,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 10.2778,
+      "duration_sec": 0.2338,
+      "pitch": 42,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 10.2778,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 10.5556,
+      "duration_sec": 0.2338,
+      "pitch": 45,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 10.5556,
+      "duration_sec": 0.2338,
+      "pitch": 54,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 10.5556,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 10.5556,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 10.5556,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 10.8333,
+      "duration_sec": 0.1782,
+      "pitch": 45,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 10.8333,
+      "duration_sec": 0.1782,
+      "pitch": 52,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 10.8333,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 10.8333,
+      "duration_sec": 0.1389,
+      "pitch": 46,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 11.1111,
+      "duration_sec": 0.2338,
+      "pitch": 45,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 11.1111,
+      "duration_sec": 0.2338,
+      "pitch": 52,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 11.1111,
+      "duration_sec": 0.2338,
+      "pitch": 33,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 11.1111,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 11.1111,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 11.3889,
+      "duration_sec": 0.1782,
+      "pitch": 45,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 11.3889,
+      "duration_sec": 0.1782,
+      "pitch": 52,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 11.3889,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 11.3889,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 11.6667,
+      "duration_sec": 0.2338,
+      "pitch": 45,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 11.6667,
+      "duration_sec": 0.2338,
+      "pitch": 54,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 11.6667,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 11.6667,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 11.6667,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 11.9445,
+      "duration_sec": 0.1782,
+      "pitch": 45,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 11.9445,
+      "duration_sec": 0.1782,
+      "pitch": 52,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 11.9445,
+      "duration_sec": 0.2338,
+      "pitch": 42,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 11.9445,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 12.2222,
+      "duration_sec": 0.2338,
+      "pitch": 45,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 12.2222,
+      "duration_sec": 0.2338,
+      "pitch": 52,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 12.2222,
+      "duration_sec": 0.2338,
+      "pitch": 43,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 12.2222,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 12.2222,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 12.5,
+      "duration_sec": 0.1782,
+      "pitch": 45,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 12.5,
+      "duration_sec": 0.1782,
+      "pitch": 52,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 12.5,
+      "duration_sec": 0.2338,
+      "pitch": 42,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 12.5,
+      "duration_sec": 0.1111,
+      "pitch": 36,
+      "velocity": 92,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 12.5,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 12.7778,
+      "duration_sec": 0.2338,
+      "pitch": 45,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 12.7778,
+      "duration_sec": 0.2338,
+      "pitch": 54,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 12.7778,
+      "duration_sec": 0.2338,
+      "pitch": 40,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 12.7778,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 12.7778,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 13.0556,
+      "duration_sec": 0.1782,
+      "pitch": 45,
+      "velocity": 86,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 13.0556,
+      "duration_sec": 0.1782,
+      "pitch": 52,
+      "velocity": 82,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 13.0556,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 13.0556,
+      "duration_sec": 0.1389,
+      "pitch": 46,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 13.3333,
+      "duration_sec": 0.4722,
+      "pitch": 47,
+      "velocity": 108,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 13.3333,
+      "duration_sec": 0.4722,
+      "pitch": 54,
+      "velocity": 104,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 13.3333,
+      "duration_sec": 0.2338,
+      "pitch": 35,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 13.3333,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 13.3333,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 13.6111,
+      "duration_sec": 0.2338,
+      "pitch": 39,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 13.6111,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 13.8889,
+      "duration_sec": 0.4722,
+      "pitch": 45,
+      "velocity": 106,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 13.8889,
+      "duration_sec": 0.4722,
+      "pitch": 52,
+      "velocity": 102,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 13.8889,
+      "duration_sec": 0.2338,
+      "pitch": 42,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 13.8889,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 13.8889,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 14.1667,
+      "duration_sec": 0.2338,
+      "pitch": 44,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 14.1667,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 14.4445,
+      "duration_sec": 0.2338,
+      "pitch": 52,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 14.4445,
+      "duration_sec": 0.2338,
+      "pitch": 45,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 14.4445,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 14.4445,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 14.7222,
+      "duration_sec": 0.2338,
+      "pitch": 55,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 14.7222,
+      "duration_sec": 0.2338,
+      "pitch": 44,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 14.7222,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 15.0,
+      "duration_sec": 0.2338,
+      "pitch": 57,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 15.0,
+      "duration_sec": 0.2338,
+      "pitch": 42,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 15.0,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 15.0,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 15.2778,
+      "duration_sec": 0.2338,
+      "pitch": 59,
+      "velocity": 98,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 15.2778,
+      "duration_sec": 0.2338,
+      "pitch": 39,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 15.2778,
+      "duration_sec": 0.1389,
+      "pitch": 46,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 15.5556,
+      "duration_sec": 0.2338,
+      "pitch": 64,
+      "velocity": 100,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 15.5556,
+      "duration_sec": 0.2338,
+      "pitch": 28,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 15.5556,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 15.5556,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 15.8333,
+      "duration_sec": 0.2338,
+      "pitch": 62,
+      "velocity": 100,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 15.8333,
+      "duration_sec": 0.2338,
+      "pitch": 32,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 15.8333,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 16.1111,
+      "duration_sec": 0.2338,
+      "pitch": 59,
+      "velocity": 100,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 16.1111,
+      "duration_sec": 0.2338,
+      "pitch": 35,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 16.1111,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 16.1111,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 16.3889,
+      "duration_sec": 0.2338,
+      "pitch": 57,
+      "velocity": 100,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 16.3889,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 16.3889,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 16.6667,
+      "duration_sec": 0.2338,
+      "pitch": 55,
+      "velocity": 100,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 16.6667,
+      "duration_sec": 0.2338,
+      "pitch": 38,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 16.6667,
+      "duration_sec": 0.1389,
+      "pitch": 36,
+      "velocity": 108,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 16.6667,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 16.9445,
+      "duration_sec": 0.2338,
+      "pitch": 52,
+      "velocity": 100,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 16.9445,
+      "duration_sec": 0.2338,
+      "pitch": 37,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 16.9445,
+      "duration_sec": 0.1111,
+      "pitch": 36,
+      "velocity": 92,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 16.9445,
+      "duration_sec": 0.1389,
+      "pitch": 42,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 17.2222,
+      "duration_sec": 0.5556,
+      "pitch": 40,
+      "velocity": 112,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 17.2222,
+      "duration_sec": 0.5556,
+      "pitch": 47,
+      "velocity": 108,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 17.2222,
+      "duration_sec": 0.5556,
+      "pitch": 52,
+      "velocity": 104,
+      "channel": 0,
+      "preset": "plucked_clean"
+    },
+    {
+      "time_sec": 17.2222,
+      "duration_sec": 0.2338,
+      "pitch": 35,
+      "velocity": 94,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 17.2222,
+      "duration_sec": 0.1389,
+      "pitch": 38,
+      "velocity": 104,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 17.2222,
+      "duration_sec": 0.1111,
+      "pitch": 42,
+      "velocity": 76,
+      "channel": 9,
+      "preset": "drum_kit"
+    },
+    {
+      "time_sec": 17.5,
+      "duration_sec": 0.2338,
+      "pitch": 32,
+      "velocity": 80,
+      "channel": 1,
+      "preset": "bass_finger"
+    },
+    {
+      "time_sec": 17.5,
+      "duration_sec": 0.1389,
+      "pitch": 46,
+      "velocity": 70,
+      "channel": 9,
+      "preset": "drum_kit"
+    }
+  ]
+}

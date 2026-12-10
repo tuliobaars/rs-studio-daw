@@ -1,0 +1,35 @@
+/* RS Studio DAW Design Tokens — 100% offline system typography and dark studio palette */
+:root {
+  --bg-canvas: #0b0e14;
+  --bg-surface: #131924;
+  --bg-elevated: #1b2333;
+  --bg-hover: #243047;
+  --border-subtle: #28354d;
+  --border-strong: #3b4c6e;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #a8b5c9;
+  --text-muted: #6f7f99;
+
+  --accent-primary: #38bdf8;
+  --accent-glow: rgba(56, 189, 248, 0.22);
+  --accent-success: #22c55e;
+  --accent-warning: #f59e0b;
+  --accent-danger: #ef4444;
+
+  /* 6-String Highway Lane Colors (Low to High String) */
+  --lane-0: #e5484d;
+  --lane-1: #f5c542;
+  --lane-2: #3b82f6;
+  --lane-3: #f97316;
+  --lane-4: #22c55e;
+  --lane-5: #a855f7;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.35);
+}

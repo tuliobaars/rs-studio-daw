@@ -1,0 +1,311 @@
+/* RS Studio DAW — Jam room */
+.jam-layout {
+  display: grid;
+  grid-template-columns: minmax(300px, 380px) 1fr;
+  gap: 16px;
+  padding: 16px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.jam-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+}
+
+.jam-setup h2 {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+}
+
+.jam-setup h3 {
+  margin: 14px 0 6px;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+}
+
+.jam-lede {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.jam-styles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.jam-style {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 7px 9px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+  text-align: left;
+}
+
+.jam-style small {
+  color: var(--text-muted);
+  font-size: 0.68rem;
+}
+
+.jam-style:hover {
+  border-color: var(--border-strong);
+}
+
+.jam-style.active {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 1px var(--accent-primary) inset;
+  background: var(--bg-hover);
+}
+
+.jam-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0;
+}
+
+.jam-slider {
+  display: grid;
+  grid-template-columns: 110px 1fr 44px;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.jam-slider input {
+  accent-color: var(--accent-primary);
+}
+
+.jam-slider output {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  text-align: right;
+}
+
+.jam-setup .check {
+  display: block;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: var(--text-secondary);
+}
+
+.jam-setup .check input {
+  margin: 0 6px 0 0;
+  vertical-align: -2px;
+}
+
+.jam-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.jam-go {
+  width: 56px;
+  height: 56px;
+  font-size: 1.3rem;
+}
+
+.jam-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.jam-big {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.jam-meter {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.jam-meter span {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.jam-meter b {
+  font-family: var(--font-mono);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.jam-meter small {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.jam-timing {
+  display: grid;
+  grid-template-columns: 44px 1fr 44px;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.jam-timing span:last-child {
+  text-align: right;
+}
+
+.jam-track {
+  position: relative;
+  height: 14px;
+  border-radius: 7px;
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.25), rgba(34, 197, 94, 0.35) 45%, rgba(34, 197, 94, 0.35) 55%, rgba(245, 158, 11, 0.3));
+}
+
+.jam-track em {
+  position: absolute;
+  left: 50%;
+  top: -3px;
+  bottom: -3px;
+  width: 1px;
+  background: var(--text-muted);
+}
+
+.jam-track i {
+  position: absolute;
+  top: -4px;
+  width: 6px;
+  height: 22px;
+  margin-left: -3px;
+  left: 50%;
+  border-radius: 3px;
+  background: var(--text-primary);
+  transition: left 0.12s ease-out;
+}
+
+.jam-beats {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+}
+
+.jam-dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  border: 2px solid var(--border-strong);
+}
+
+.jam-dot.down {
+  border-color: var(--accent-warning);
+}
+
+.jam-dot.on {
+  background: var(--accent-primary);
+  box-shadow: 0 0 14px var(--accent-glow);
+}
+
+.jam-dot.down.on {
+  background: var(--accent-warning);
+}
+
+.jam-energy {
+  display: grid;
+  grid-template-columns: 60px 1fr 44px;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+
+.jam-energy output {
+  font-family: var(--font-mono);
+  text-align: right;
+}
+
+.jam-bar {
+  height: 12px;
+  border-radius: 6px;
+  background: var(--bg-elevated);
+  overflow: hidden;
+}
+
+.jam-bar.small {
+  height: 6px;
+}
+
+.jam-bar i {
+  display: block;
+  height: 100%;
+  transform-origin: left center;
+  transform: scaleX(0.02);
+  background: linear-gradient(90deg, var(--accent-success), var(--accent-warning) 70%, var(--accent-danger));
+  will-change: transform;
+}
+
+.jam-parts {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.jam-part {
+  display: grid;
+  grid-template-columns: 80px 1fr 140px;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.78rem;
+}
+
+.jam-role {
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+}
+
+.jam-inst {
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.jam-hint {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 860px) {
+  .jam-layout {
+    grid-template-columns: 1fr;
+  }
+  .jam-big {
+    grid-template-columns: 1fr;
+  }
+}
